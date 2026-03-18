@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Brand tokens */
+    --navy: 0.25 0.055 237;
+    --orange: 0.67 0.175 55;
+    --alt-bg: 0.965 0.012 240;
+
+    /* Semantic tokens */
+    --background: 1 0 0;
+    --foreground: 0.18 0.018 264;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.018 264;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.018 264;
+    --primary: 0.25 0.055 237;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.965 0.012 240;
+    --secondary-foreground: 0.25 0.055 237;
+    --muted: 0.965 0.012 240;
+    --muted-foreground: 0.55 0.012 264;
+    --accent: 0.67 0.175 55;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.91 0.01 240;
+    --input: 0.91 0.01 240;
+    --ring: 0.67 0.175 55;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.25 0.055 237;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.67 0.175 55;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.3 0.065 237;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.35 0.065 237;
+    --sidebar-ring: 0.67 0.175 55;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
